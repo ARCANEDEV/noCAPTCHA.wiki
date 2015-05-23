@@ -9,10 +9,10 @@ reCAPTCHA comes in the form of a widget that you can easily add to your blog, fo
 > Source : [Google RECAPTCHA](https://developers.google.com/recaptcha/)
 
 ## Table of contents
-1. [Requirements](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Requirements)
-2. [Version Compatibility](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Version-Compatibility)
-3. [Installation and Setup](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Installation-and-Setup)
-4. [Configuration](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Configuration)
-5. [Usage](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Usage)
-6. [Extras](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Extras)
-7. [FAQ](https://github.com/ARCANEDEV/noCAPTCHA/wiki/FAQ)
+1. [Requirements](https://github.com/ARCANEDEV/noCAPTCHA/wiki/1.-Requirements)
+2. [Version Compatibility](https://github.com/ARCANEDEV/noCAPTCHA/wiki/2.-Version-Compatibility)
+3. [Installation and Setup](https://github.com/ARCANEDEV/noCAPTCHA/wiki/3.-Installation-and-Setup)
+4. [Configuration](https://github.com/ARCANEDEV/noCAPTCHA/wiki/4.-Configuration)
+5. [Usage](https://github.com/ARCANEDEV/noCAPTCHA/wiki/5.-Usage)
+6. [Extras](https://github.com/ARCANEDEV/noCAPTCHA/wiki/6.-Extras)
+7. [FAQ](https://github.com/ARCANEDEV/noCAPTCHA/wiki/7.-FAQ)
