@@ -1,5 +1,3 @@
-# USAGE
-
 ## Hard Coded (Any PHP Project)
 Checkout example below:
 ```php
