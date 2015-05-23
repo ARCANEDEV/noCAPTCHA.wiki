@@ -1,5 +1,3 @@
-# Version Compatibility
-
 > Note: This is a framework-agnostic package, so you can use any version of this package in your PHP project.
 
  Laravel                       | noCaptcha                           | Travis
