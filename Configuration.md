@@ -1,4 +1,3 @@
-# Configuration
 There is not really a need to publish the configuration file. Both the `secret` and `sitekey` should be set in your environment file so it won't be available in your versioning system.
 
 ## Option 1 - Environment Configuration:
