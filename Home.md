@@ -6,10 +6,10 @@ reCAPTCHA comes in the form of a widget that you can easily add to your blog, fo
 > Source : [Google RECAPTCHA](https://developers.google.com/recaptcha/)
 
 ## Table of contents
-- [Requirements](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Requirements)
-- [Version Compatibility](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Version-Compatibility)
-- [Installation and Setup](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Installation-and-Setup)
-- [Configuration](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Configuration)
-- [Usage](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Usage)
-- [Extras](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Extras)
-- [FAQ](https://github.com/ARCANEDEV/noCAPTCHA/wiki/FAQ)
+1. [Requirements](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Requirements)
+2. [Version Compatibility](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Version-Compatibility)
+3. [Installation and Setup](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Installation-and-Setup)
+4. [Configuration](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Configuration)
+5. [Usage](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Usage)
+6. [Extras](https://github.com/ARCANEDEV/noCAPTCHA/wiki/Extras)
+7. [FAQ](https://github.com/ARCANEDEV/noCAPTCHA/wiki/FAQ)
