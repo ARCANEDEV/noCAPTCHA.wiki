@@ -1,8 +1,7 @@
 # Installation and Setup
 
-## INSTALLATION
 
-### Composer
+## Composer
 You can install this package via [Composer](http://getcomposer.org/) by running this command `composer require "arcanedev/no-captcha:~2.0"`.
 
 Or by adding the package to your `composer.json` 
@@ -19,9 +18,10 @@ Then install it via `composer install` or `composer update`.
 
 > For Laravel 4.2, use `~1.2` version.
 
-### Laravel
 
-#### Setup
+## Laravel
+
+### Setup
 Once the package is installed, you can register the service provider in `config/app.php` in the `providers` array:
 
 ```php
