@@ -1,6 +1,3 @@
-# Installation and Setup
-
-
 ## Composer
 You can install this package via [Composer](http://getcomposer.org/) by running this command `composer require "arcanedev/no-captcha:~2.0"`.
 
